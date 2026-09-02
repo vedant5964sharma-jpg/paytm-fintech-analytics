@@ -1,0 +1,44 @@
+[
+  {
+    "doc_id": "doc_01",
+    "risk_flags": [],
+    "hedging_detected": true,
+    "sentiment": "cautious"
+  },
+  {
+    "doc_id": "doc_02",
+    "risk_flags": [
+      "litigation"
+    ],
+    "hedging_detected": false,
+    "sentiment": "neutral"
+  },
+  {
+    "doc_id": "doc_03",
+    "risk_flags": [
+      "customer concentration"
+    ],
+    "hedging_detected": false,
+    "sentiment": "neutral"
+  },
+  {
+    "doc_id": "doc_04",
+    "risk_flags": [],
+    "hedging_detected": true,
+    "sentiment": "cautious"
+  },
+  {
+    "doc_id": "doc_05",
+    "risk_flags": [],
+    "hedging_detected": false,
+    "sentiment": "confident"
+  },
+  {
+    "doc_id": "doc_06",
+    "risk_flags": [
+      "regulatory"
+    ],
+    "hedging_detected": false,
+    "sentiment": "neutral"
+  }
+]

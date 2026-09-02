@@ -1,0 +1,10 @@
+{
+  "default_rate": 0.2025,
+  "missing_bureau_pct": 0.2,
+  "train_rows": 300,
+  "test_rows": 100,
+  "train_nonmissing_bureau_median": 612.0,
+  "isolation_forest_contamination": 0.05660377358490566,
+  "isolation_forest_flagged": 15,
+  "seeded_anomaly_recall": 0.7333333333333333
+}
