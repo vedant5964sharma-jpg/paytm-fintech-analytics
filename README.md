@@ -47,13 +47,13 @@ paytm_fintech_capstone/
 
 ## Setup
 
-Python 3.10+ is recommended. Install the single consolidated dependency file:
+
 
 ```bash
 pip install -r requirements.txt
 ```
 
-No paid service is required. Part 3's graded path defaults to `MOCK_LLM=1` and makes no LLM network calls.
+
 
 ## Run everything
 
@@ -67,7 +67,7 @@ cd ai_advisory_blockchain && python advisory_agent.py && python extract_disclosu
 
 The payment and credit generators must be run from their own folders because their CSV outputs use relative paths.
 
-## What makes this submission strong
+
 
 ### 1. Payments — controls, not just charts
 
