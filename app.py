@@ -6,11 +6,10 @@ import streamlit as st
 ROOT = Path(__file__).resolve().parent
 PAY = ROOT / "payments_fraud_analytics"
 CREDIT = ROOT / "credit_risk_lending_ml" / "outputs"
-AI = ROOT / "ai_advisory_blockchain"
 
 st.set_page_config(page_title="Paytm Fintech Analytics", layout="wide")
 st.title("Paytm Fintech Analytics")
-st.caption("Educational capstone | Synthetic data | Offline advisory simulation")
+st.caption("Educational capstone | Synthetic data")
 st.sidebar.info("Displays saved pipeline outputs. Run python run_all.py to refresh them.")
 
 def read_csv(path):
@@ -37,7 +36,7 @@ def show_report(path):
     except (OSError, UnicodeError):
         st.info(f"Missing or unreadable report: {path.name}")
 
-page = st.sidebar.radio("Module", ["Payments & Fraud", "Credit Risk", "AI Advisory"])
+page = st.sidebar.radio("Module", ["Payments & Fraud", "Credit Risk"])
 
 if page == "Payments & Fraud":
     st.header("Payments & Fraud")
@@ -87,15 +86,3 @@ elif page == "Credit Risk":
         show_table(CREDIT / "anomaly_scored.csv")
     with st.expander("Model report"):
         show_report(CREDIT / "model_report.md")
-
-else:
-    st.header("AI Advisory & Blockchain Risk")
-    st.info("Recorded deterministic advisory outputs, not live AI or investment advice.")
-    reports = {"Portfolio advisory": "agent_run.md", "Disclosure extraction": "disclosure_run.md",
-               "Bull / bear debate": "debate_run.md", "DCF valuation": "dcf_report.md",
-               "Blockchain risk": "blockchain_risk_note.md"}
-    selected = st.selectbox("Report", list(reports))
-    show_report(AI / reports[selected])
-    if selected == "DCF valuation":
-        st.subheader("Valuation sensitivity")
-        show_table(AI / "dcf_sensitivity.csv")
