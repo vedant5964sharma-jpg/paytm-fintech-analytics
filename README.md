@@ -55,6 +55,17 @@ pip install -r requirements.txt
 
 
 
+## Run the Streamlit dashboard
+
+From the repository root, run:
+
+```bash
+python -m pip install -r requirements-streamlit.txt
+python -m streamlit run app.py
+```
+
+The browser opens the Payments & Fraud and Credit Risk dashboard. It reads the saved outputs already included in the repository; no API key or pipeline rerun is required. To refresh those outputs, run `python run_all.py` separately.
+
 ## Run everything
 
 From the repository root:
