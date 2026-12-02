@@ -5,3 +5,5 @@ matplotlib>=3.9
 openpyxl>=3.1
 # LibreOffice is optional for recalculating the Excel workbook formulas.
 pytest>=8.0
+streamlit>=1.45,<2
+tabulate>=0.9
