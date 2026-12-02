@@ -1,5 +1,9 @@
 # Paytm FinTech Analytics & AI Platform
 
+[![Deploy to Streamlit](https://img.shields.io/badge/Deploy%20to-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://share.streamlit.io/deploy?repository=vedant5964sharma-jpg%2Fpaytm-fintech-analytics&branch=main&mainModule=app.py)
+
+Click the badge to configure and deploy the dashboard on Streamlit Community Cloud. GitHub sign-in and initial deployment are required.
+
 > **One connected fintech analytics platform — Payments & Fraud + Credit Risk ML + AI Advisory & Blockchain Risk**
 
 This repository implements the complete 100-mark capstone as **one coherent Paytm story**, using only synthetic data and a deterministic offline AI baseline. The three modules are deliberately linked by a common operating model: detect payment risk, quantify lending risk, then support wealth decisions with transparent portfolio analytics and AI-assisted disclosure review.
