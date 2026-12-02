@@ -1,8 +1,8 @@
 # Paytm FinTech Analytics & AI Platform
 
-[![Deploy to Streamlit](https://img.shields.io/badge/Deploy%20to-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://share.streamlit.io/deploy?repository=vedant5964sharma-jpg%2Fpaytm-fintech-analytics&branch=main&mainModule=app.py)
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://vedant5964sharma-jpg-paytm-fintech-analytics-app-cam39w.streamlit.app/)
 
-Click the badge to configure and deploy the dashboard on Streamlit Community Cloud. GitHub sign-in and initial deployment are required.
+Click the badge to open the hosted Payments & Fraud and Credit Risk dashboard directly in your browser. No local installation is required.
 
 > **One connected fintech analytics platform — Payments & Fraud + Credit Risk ML + AI Advisory & Blockchain Risk**
 
