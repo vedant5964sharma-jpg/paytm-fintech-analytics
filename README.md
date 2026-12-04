@@ -1,12 +1,12 @@
 # Paytm FinTech Analytics & AI Platform
 
+How do you spot missing payments, settlement mismatches, and risky loan applications? This capstone uses Python, SQL, and Streamlit to explore payment reconciliation, fraud-risk signals, and credit-risk modeling on synthetic data.
+
 [![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://vedant5964sharma-jpg-paytm-fintech-analytics-app-cam39w.streamlit.app/)
 
-Click the badge to open the hosted Payments & Fraud and Credit Risk dashboard directly in your browser. No local installation is required.
+**Try it:** Open **Payments & Fraud → Reconciliation** to see where the transaction ledger and gateway export disagree. The capstone reports a **90.49% match rate** on its synthetic example. The hosted dashboard covers Payments & Fraud and Credit Risk; the advisory module stays offline.
 
-> **One connected fintech analytics platform — Payments & Fraud + Credit Risk ML + AI Advisory & Blockchain Risk**
-
-This repository implements the complete 100-mark capstone as **one coherent Paytm story**, using only synthetic data and a deterministic offline AI baseline. The three modules are deliberately linked by a common operating model: detect payment risk, quantify lending risk, then support wealth decisions with transparent portfolio analytics and AI-assisted disclosure review.
+![Paytm FinTech Analytics dashboard showing the Payments and Fraud module](https://github.com/user-attachments/assets/cf89c0eb-6d37-42da-a574-3ec02a80ac69)
 
 ## Repository map
 
